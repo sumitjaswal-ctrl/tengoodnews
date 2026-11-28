@@ -1,6 +1,73 @@
 {
- "updated_at": "2026-11-21T23:50:25+05:30",
+ "updated_at": "2026-11-28T23:50:16+05:30",
  "editions": [
+  {
+   "week_start": "2026-11-22",
+   "week_end": "2026-11-28",
+   "best": [
+    {
+     "id": "g0ab81e858b",
+     "title": "‘Extraordinary’ Drug May Actually Cure High Blood Pressure Caused by Hormones, And it’s FDA-Approved",
+     "url": "https://www.goodnewsnetwork.org/drug-may-actually-cure-high-blood-pressure-caused-by-hormones",
+     "source": "Good News Network",
+     "published_at": "2026-11-22T14:58:57+00:00",
+     "summary": "FDA-approved drug baxdrostat may cure hormone-related high blood pressure, with lasting relief after treatment.",
+     "category": "Health & Medicine",
+     "region": "world",
+     "uplift": 9,
+     "day": "2026-11-22"
+    },
+    {
+     "id": "g78384e7018",
+     "title": "One-of-a-Kind Refuge to 200,000 Walrus Protected Forever in Alaska",
+     "url": "https://www.goodnewsnetwork.org/one-of-a-kind-refuge-to-200000-walrus-protected-forever-in-alaska",
+     "source": "Good News Network",
+     "published_at": "2026-11-23T16:04:07+00:00",
+     "summary": "Alaska protects a unique walrus refuge, safeguarding 200,000 individuals.",
+     "category": "Environment & Wildlife",
+     "region": "world",
+     "uplift": 9,
+     "day": "2026-11-24"
+    },
+    {
+     "id": "g7b7c1456fd",
+     "title": "Two Surgeons, Five Robotic Arms & A Surgical Robot Built In India",
+     "url": "https://thebetterindia.com/videos/health/two-surgeons-five-robotic-arms-a-surgical-robot-built-in-india-12836072",
+     "source": "The Better India",
+     "published_at": "2026-11-23T09:32:52+00:00",
+     "summary": "Indian surgeons performed a heart bypass using five robotic arms, a new technique.",
+     "category": "Health & Medicine",
+     "region": "india",
+     "uplift": 9,
+     "day": "2026-11-24"
+    },
+    {
+     "id": "ga945e6ae69",
+     "title": "Science Release: Webb shows how supernova dust chronicles star evolution",
+     "url": "https://esawebb.org/news/weic2624",
+     "source": "ESA/Webb",
+     "published_at": "2026-11-23T15:00:00+00:00",
+     "summary": "Webb telescope reveals supernova dust details, offering new insights into star evolution.",
+     "category": "Science & Innovation",
+     "region": "world",
+     "uplift": 9,
+     "day": "2026-11-24"
+    },
+    {
+     "id": "g22849f6e21",
+     "title": "How 3 Lakh Indian Students Are Learning to Code on Their Phones",
+     "url": "https://thebetterindia.com/web-stories/technology/coding-on-smartphones-codeyogi-edtech-india-12844947",
+     "source": "The Better India",
+     "published_at": "2026-11-27T07:30:37+00:00",
+     "summary": "Three hundred thousand Indian students are learning to code on their phones.",
+     "category": "Education & Youth",
+     "region": "india",
+     "uplift": 8,
+     "day": "2026-11-27"
+    }
+   ],
+   "almost": []
+  },
   {
    "week_start": "2026-11-15",
    "week_end": "2026-11-21",
