@@ -1,6 +1,73 @@
 {
- "updated_at": "2026-11-28T23:50:16+05:30",
+ "updated_at": "2026-12-05T23:50:18+05:30",
  "editions": [
+  {
+   "week_start": "2026-11-29",
+   "week_end": "2026-12-05",
+   "best": [
+    {
+     "id": "g2ab33c8d22",
+     "title": "The Untold Story of Ananya Panday’s Grandfather",
+     "url": "https://thebetterindia.com/videos/the-untold-story-of-ananya-pandays-grandfather-12850138",
+     "source": "The Better India",
+     "published_at": "2026-11-28T15:30:22+00:00",
+     "summary": "Dr Sharad Panday pioneered India's first heart transplant and over 100 bloodless open-heart surgeries.",
+     "category": "Health & Medicine",
+     "region": "india",
+     "uplift": 9,
+     "day": "2026-11-29"
+    },
+    {
+     "id": "g63d4d3cdec",
+     "title": "Mexico passes animal welfare law recognizing animals as sentient: ‘This is a historic turning point’",
+     "url": "https://www.goodgoodgood.co/articles/mexico-animal-welfare-law-sentient",
+     "source": "Good Good Good",
+     "published_at": "2026-11-30T22:20:00+00:00",
+     "summary": "Mexico passed a law recognizing animals as sentient, a historic turning point.",
+     "category": "Animals",
+     "region": "world",
+     "uplift": 9,
+     "day": "2026-12-01"
+    },
+    {
+     "id": "gcebfa587d2",
+     "title": "A First in 35 Years: India’s Human Development Index Ranking Is a Win for Every Indian",
+     "url": "https://thebetterindia.com/governance/india-human-development-index-ranking-high-category-undp-2026-12862209",
+     "source": "The Better India",
+     "published_at": "2026-12-03T11:00:31+00:00",
+     "summary": "India's HDI ranking improved, marking a first in 35 years.",
+     "category": "Society & Rights",
+     "region": "india",
+     "uplift": 9,
+     "day": "2026-12-03"
+    },
+    {
+     "id": "g400adc071a",
+     "title": "An off-the-shelf cancer vaccine extended survival in leukemia patients",
+     "url": "https://www.optimistdaily.com/2026/12/an-off-the-shelf-cancer-vaccine-extended-survival-in-leukemia-patients",
+     "source": "The Optimist Daily",
+     "published_at": "2026-12-04T00:00:14+00:00",
+     "summary": "Cancer vaccine extended median survival of leukemia patients in phase 3 trial.",
+     "category": "Health & Medicine",
+     "region": "world",
+     "uplift": 9,
+     "day": "2026-12-04"
+    },
+    {
+     "id": "ge5b8f5f880",
+     "title": "Uber Drivers Are Flocking to EVs",
+     "url": "https://reasonstobecheerful.world/uber-drivers-are-flocking-to-evs",
+     "source": "Reasons to be Cheerful",
+     "published_at": "2026-11-30T14:58:47+00:00",
+     "summary": "Uber drivers are increasingly adopting electric vehicles due to high gasoline prices.",
+     "category": "Climate & Clean Energy",
+     "region": "world",
+     "uplift": 8,
+     "day": "2026-11-30"
+    }
+   ],
+   "almost": []
+  },
   {
    "week_start": "2026-11-22",
    "week_end": "2026-11-28",
