@@ -1,6 +1,85 @@
 {
- "updated_at": "2026-12-05T23:50:18+05:30",
+ "updated_at": "2026-12-12T23:50:18+05:30",
  "editions": [
+  {
+   "week_start": "2026-12-06",
+   "week_end": "2026-12-12",
+   "best": [
+    {
+     "id": "g3132e5fb19",
+     "title": "How a Mysuru Librarian Brought Chanakya’s Lost Guide to Money, Markets & Kingdoms Back to the World",
+     "url": "https://thebetterindia.com/culture/history-mysuru-palm-leaf-manuscript-arthashastra-discovery-12866697",
+     "source": "The Better India",
+     "published_at": "2026-12-06T04:16:26+00:00",
+     "summary": "Mysuru librarian recovered Chanakya’s ancient guide on governance and shared it globally.",
+     "category": "Education & Youth",
+     "region": "india",
+     "uplift": 9,
+     "day": "2026-12-06"
+    },
+    {
+     "id": "g304a7529ac",
+     "title": "World’s largest wildlife crossing opens over LA freeway",
+     "url": "https://www.optimistdaily.com/2026/12/worlds-largest-wildlife-crossing-opens-over-la-freeway",
+     "source": "The Optimist Daily",
+     "published_at": "2026-12-07T00:00:11+00:00",
+     "summary": "World’s largest wildlife crossing opens over LA freeway, reconnecting habitats.",
+     "category": "Environment & Wildlife",
+     "region": "world",
+     "uplift": 9,
+     "day": "2026-12-07"
+    },
+    {
+     "id": "gd1d22bb6d7",
+     "title": "A national bioclimatic atlas to support ecological research",
+     "url": "https://india.mongabay.com/short-article/2026/12/a-national-bioclimatic-atlas-to-support-ecological-research",
+     "source": "Mongabay India",
+     "published_at": "2026-12-10T14:03:07+00:00",
+     "summary": "IIT Delhi researchers released IPEDClim, a high-resolution bioclimatic dataset for ecological studies.",
+     "category": "Science & Innovation",
+     "region": "india",
+     "uplift": 9,
+     "day": "2026-12-10"
+    },
+    {
+     "id": "gc173d6aa1e",
+     "title": "470 votes to zero: Mexico passes its first national animal welfare law",
+     "url": "https://www.optimistdaily.com/2026/12/470-votes-to-zero-mexico-passes-its-first-national-animal-welfare-law",
+     "source": "The Optimist Daily",
+     "published_at": "2026-12-11T00:00:39+00:00",
+     "summary": "Mexico passed its first national animal welfare law with a 470-0 vote.",
+     "category": "Society & Rights",
+     "region": "world",
+     "uplift": 9,
+     "day": "2026-12-11"
+    },
+    {
+     "id": "ge385341415",
+     "title": "A record number of Latinas will serve in Congress",
+     "url": "https://www.goodgoodgood.co/articles/record-number-latinas-congress",
+     "source": "Good Good Good",
+     "published_at": "2026-12-07T15:55:00+00:00",
+     "summary": "Record number of Latinas elected to U.S. Congress.",
+     "category": "Society & Rights",
+     "region": "world",
+     "uplift": 9,
+     "day": "2026-12-08"
+    }
+   ],
+   "almost": [
+    {
+     "id": "g3ca53c14e3",
+     "title": "Latest updates: BepiColombo's arrival at Mercury",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+     "source": "ESA Space Science",
+     "published_at": "2026-12-10T09:00:00+00:00",
+     "summary": "BepiColombo is arriving at Mercury after eight years of travel.",
+     "category": "Science & Innovation",
+     "region": "world",
+     "uplift": 8
+    }
+   ]
+  },
   {
    "week_start": "2026-11-29",
    "week_end": "2026-12-05",
