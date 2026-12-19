@@ -1,6 +1,85 @@
 {
- "updated_at": "2026-12-12T23:50:18+05:30",
+ "updated_at": "2026-12-19T23:50:19+05:30",
  "editions": [
+  {
+   "week_start": "2026-12-13",
+   "week_end": "2026-12-19",
+   "best": [
+    {
+     "id": "gfae28e42c0",
+     "title": "Science Release: Evidence stacks up: Webb details some of first stars to form",
+     "url": "https://esawebb.org/news/weic2623",
+     "source": "ESA/Webb",
+     "published_at": "2026-12-18T13:00:00+00:00",
+     "summary": "James Webb Space Telescope provides evidence of some of the first stars to form after the Big Bang.",
+     "category": "Science & Innovation",
+     "region": "world",
+     "uplift": 10,
+     "day": "2026-12-18"
+    },
+    {
+     "id": "g9e1312f81e",
+     "title": "The largest salmon restoration project in history provided a ‘step-by-step’ guide for the future of conservation",
+     "url": "https://www.goodgoodgood.co/articles/undam-the-klamath-river-restoration-project",
+     "source": "Good Good Good",
+     "published_at": "2026-12-17T18:07:00+00:00",
+     "summary": "The largest salmon restoration project in history offers a step-by-step guide for future conservation.",
+     "category": "Environment & Wildlife",
+     "region": "world",
+     "uplift": 9,
+     "day": "2026-12-18"
+    },
+    {
+     "id": "g0154a6c90e",
+     "title": "Food Banks Nationwide See Millions of Dollars After Mackenzie Scott’s Record $1 Billion Donation",
+     "url": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks",
+     "source": "Good News Network",
+     "published_at": "2026-12-16T16:05:41+00:00",
+     "summary": "Food banks across the U.S. are receiving portions of MacKenzie Scott’s $1 billion donation to Feeding America.",
+     "category": "Community & Kindness",
+     "region": "world",
+     "uplift": 9,
+     "day": "2026-12-17"
+    },
+    {
+     "id": "gdab1071881",
+     "title": "After 7 Nights of Searching in Assam’s Hills, Researchers Discover a New Gecko Species on a Roadside Wall",
+     "url": "https://thebetterindia.com/wildlife/new-gecko-species-discovery-assam-dima-hasao-umrangso-12900092",
+     "source": "The Better India",
+     "published_at": "2026-12-13T06:30:38+00:00",
+     "summary": "Researchers found a new gecko species on a roadside wall in Assam after seven nights of searching.",
+     "category": "Environment & Wildlife",
+     "region": "india",
+     "uplift": 8,
+     "day": "2026-12-13"
+    },
+    {
+     "id": "gc190b8b84f",
+     "title": "Bihar’s Valmiki Tiger Reserve Earns National Recognition as Tiger Numbers Rise From 10 to 54",
+     "url": "https://thebetterindia.com/wildlife/valmiki-tiger-reserve-national-recognition-wildlife-conservation-12906880",
+     "source": "The Better India",
+     "published_at": "2026-12-14T09:17:57+00:00",
+     "summary": "Valmiki Tiger Reserve sees tiger numbers rise from 10 to 54, earning national recognition.",
+     "category": "Animals",
+     "region": "india",
+     "uplift": 8,
+     "day": "2026-12-14"
+    }
+   ],
+   "almost": [
+    {
+     "id": "gd8c5709766",
+     "title": "Historic Hawaiian Land Once Designated for a Luxury Resort Is Now a Permanent Preserve",
+     "url": "https://www.goodnewsnetwork.org/hawaiian-land-preserve-hanalei",
+     "source": "Good News Network",
+     "published_at": "2026-12-14T17:02:06+00:00",
+     "summary": "A Hawaiian ridge slated for a resort is now a permanent wildlife preserve.",
+     "category": "Environment & Wildlife",
+     "region": "world",
+     "uplift": 7
+    }
+   ]
+  },
   {
    "week_start": "2026-12-06",
    "week_end": "2026-12-12",
