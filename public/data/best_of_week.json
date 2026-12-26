@@ -1,6 +1,73 @@
 {
- "updated_at": "2026-12-19T23:50:19+05:30",
+ "updated_at": "2026-12-26T23:50:19+05:30",
  "editions": [
+  {
+   "week_start": "2026-12-20",
+   "week_end": "2026-12-26",
+   "best": [
+    {
+     "id": "g071a0814db",
+     "title": "In 1966, John Denver gave a song away for Christmas. It became Peter, Paul and Mary’s biggest hit.",
+     "url": "https://www.upworthy.com/in-1966-john-denver-gave-a-song-away-for-christmas-it-became-peter-paul-and-marys-biggest-hit",
+     "source": "Upworthy",
+     "published_at": "2026-12-22T21:45:03+00:00",
+     "summary": "John Denver’s Christmas song became Peter, Paul and Mary’s biggest hit.",
+     "category": "Other",
+     "region": "world",
+     "uplift": 10,
+     "day": "2026-12-23"
+    },
+    {
+     "id": "g124843d7b5",
+     "title": "In 1963, The Beatles gave 30,000 fans a surprise Christmas gift. It was never sold in stores.",
+     "url": "https://www.upworthy.com/in-1963-the-beatles-gave-30000-fans-a-surprise-christmas-gift-it-was-never-sold-in-stores",
+     "source": "Upworthy",
+     "published_at": "2026-12-23T00:46:04+00:00",
+     "summary": "The Beatles sent a Christmas flexi‑disc to 30,000 fan club members.",
+     "category": "Other",
+     "region": "world",
+     "uplift": 10,
+     "day": "2026-12-23"
+    },
+    {
+     "id": "gf9e9eb3823",
+     "title": "The amphibians hiding under our feet",
+     "url": "https://india.mongabay.com/short-article/2026/12/the-amphibians-hiding-under-our-feet",
+     "source": "Mongabay India",
+     "published_at": "2026-12-23T10:49:58+00:00",
+     "summary": "A new caecilian species, Gegeneophis chandgadi, was discovered in Maharashtra’s Chandgad region.",
+     "category": "Science & Innovation",
+     "region": "india",
+     "uplift": 9,
+     "day": "2026-12-23"
+    },
+    {
+     "id": "g7d98b47a8c",
+     "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
+     "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria",
+     "source": "Good News Network",
+     "published_at": "2026-12-25T16:30:16+00:00",
+     "summary": "Bhutan certified malaria-free by WHO.",
+     "category": "Health & Medicine",
+     "region": "world",
+     "uplift": 9,
+     "day": "2026-12-26"
+    },
+    {
+     "id": "g364e9557f9",
+     "title": "49-YO Bihar Woman Turns Traditional Thekua & Gujiya Into a Rs 75 Crore Business",
+     "url": "https://thebetterindia.com/startup/veena-devi-traditional-snacks-thekua-bihar-business-12933105",
+     "source": "The Better India",
+     "published_at": "2026-12-21T13:30:37+00:00",
+     "summary": "Bihar woman turns traditional sweets into a Rs 75 crore business, reaching thousands of homes across India.",
+     "category": "Inspiring People",
+     "region": "india",
+     "uplift": 8,
+     "day": "2026-12-21"
+    }
+   ],
+   "almost": []
+  },
   {
    "week_start": "2026-12-13",
    "week_end": "2026-12-19",
