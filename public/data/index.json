@@ -1,7 +1,12 @@
 {
- "updated_at": "2026-12-31T15:03:18+00:00",
- "total_stories": 995,
+ "updated_at": "2027-01-01T15:03:51+00:00",
+ "total_stories": 1005,
  "days": [
+  {
+   "date": "2027-01-01",
+   "count": 10,
+   "file": "days/2027-01-01.json"
+  },
   {
    "date": "2026-12-31",
    "count": 10,
